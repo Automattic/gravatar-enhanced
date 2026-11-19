@@ -23,6 +23,8 @@ use Automattic\Gravatar\GravatarEnhanced\Block\Block;
 /**
  * @var WP_Block $block
  */
+$attributes = $block->attributes;
+
 $email = $attributes['userEmail'] ?? '';
 
 // For the author type, get the email from the author of the post in the context.
