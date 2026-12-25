@@ -155,6 +155,27 @@ div.wp-block-gravatar-block.gravatar-block {
 		.gravatar-block-link {
 			color: unset;
 		}
+
+		// Verified account icons are served as monochrome SVGs, so they can't be recolored via the image.
+		// Mask the wrapper and tint it with the text color instead. The image is hidden so its own fill
+		// doesn't paint over the tinted wrapper.
+		.gravatar-block-image--account {
+			width: 32px;
+			height: 32px;
+			background-color: currentcolor;
+			mask-image: var(--gravatar-icon-url);
+			-webkit-mask-image: var(--gravatar-icon-url);
+			mask-repeat: no-repeat;
+			-webkit-mask-repeat: no-repeat;
+			mask-size: contain;
+			-webkit-mask-size: contain;
+			mask-position: center;
+			-webkit-mask-position: center;
+
+			.gravatar-block-image__image {
+				display: none;
+			}
+		}
 	}
 
 	&.gravatar-block--child-block-unclickable .gravatar-block__child {
