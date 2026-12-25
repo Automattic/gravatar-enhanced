@@ -54,6 +54,7 @@
 		"@wordpress/editor": "^15.2.0",
 		"@wordpress/element": "^9.0.0",
 		"@wordpress/escape-html": "^3.57.0",
+		"@wordpress/html-entities": "^4.57.0",
 		"@wordpress/i18n": "^6.30.0",
 		"@wordpress/url": "^4.57.0",
 		"clsx": "^2.1.1",
